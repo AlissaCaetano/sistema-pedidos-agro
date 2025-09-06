@@ -25,7 +25,8 @@ Projeto integrador – Parte 2 (Prova de Conceito). Este repositório contém **
    ```
 
 ## Vídeo
-Coloque o link do vídeo (YouTube privado) aqui: **[COLE O LINK]**
+Coloque o link do vídeo (YouTube privado) aqui: https://www.youtube.com/watch?v=irNC10qjHvQ
+
 
 ## Integrantes
 - Alissa Caetano Santos
