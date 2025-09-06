@@ -1,0 +1,11 @@
+# Node / frontend
+node_modules/
+dist/
+build/
+.vite/
+*.log
+.DS_Store
+
+# Env files
+.env
+.env.*
